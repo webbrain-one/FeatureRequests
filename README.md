@@ -1,3 +1,5 @@
+
+
 # FeatureRequestsUI
 A starting point for apps wanting to implement Feature Requests using SwiftUI. Designed to be used with any backend.
 
@@ -9,7 +11,7 @@ A starting point for apps wanting to implement Feature Requests using SwiftUI. D
 
 * Add the View files to your project. 
 * Structure your data model to suit your needs (example provided).
-* Implement your backend (example provided).
+* Implement your backend by conforming to the `FeatureRequestsAdapter` protocol (example provided).
 * Update the View files for your needs.
 
 ## Contributing
